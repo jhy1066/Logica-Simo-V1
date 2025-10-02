@@ -1,0 +1,27 @@
+# depslib dependency file v1.0
+1759356848 source:c:\users\jonas\documents\unlam\2do año\tópicos de programación\tp_topicos_simon\main.c
+	<stdio.h>
+	<stdlib.h>
+	"logica_simon_modo_schonber.h"
+
+1759180434 source:c:\users\jonas\documents\unlam\2do año\tópicos de programación\tp_topicos_simon\tda_notas.c
+
+1759183651 source:c:\users\jonas\documents\unlam\2do año\tópicos de programación\tp_topicos_simon\notas.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<stdbool.h>
+	"notas.h"
+
+1759183816 c:\users\jonas\documents\unlam\2do año\tópicos de programación\tp_topicos_simon\notas.h
+
+1759344893 source:c:\users\jonas\documents\unlam\2do año\tópicos de programación\tp_topicos_simon\logica_simon_modo_schonber.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<stdbool.h>
+	"logica_simon_modo_schonber.h"
+
+1759356848 c:\users\jonas\documents\unlam\2do año\tópicos de programación\tp_topicos_simon\logica_simon_modo_schonber.h
+	<stdbool.h>
+
